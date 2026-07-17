@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallAgent</string>
+
+    <!-- Home -->
+    <string name="agent_status_active">Agent Active</string>
+    <string name="agent_status_inactive">Agent Inactive</string>
+    <string name="home_phase0_hint">The floating bubble arrives in Phase 2 — nothing to do here yet.</string>
+
+    <!-- Onboarding (Phase 0 placeholders — replaced by permission cards in Phase 1) -->
+    <string name="onboarding_placeholder_title">Permissions setup</string>
+    <string name="onboarding_placeholder_body">Phase 1 will walk you through each permission, one at a time, with a plain-language explanation of why it\'s needed.</string>
+    <string name="onboarding_placeholder_continue">Continue</string>
+</resources>
